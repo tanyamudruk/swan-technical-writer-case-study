@@ -17,10 +17,12 @@ After each point, I left an HTML comment in the guide's source saying how I veri
 
 ## Questions before publishing
 
-### Details don't match
-
 - **Product:** Is Conflict in Web Banking always the same as `BindingUserError` in the Dashboard?
 - **Legal (data protection):** What can an agent tell a user about which detail didn't match, for example the birth date the inviter entered?
+
+## Extras
+
+- [Status diagram](invitation-flowchart.md): how a membership moves between statuses, so agents can see where a user is stuck.
 
 ## If I had more time
 
