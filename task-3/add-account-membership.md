@@ -1,8 +1,6 @@
 # Add an account membership with the API
 
-The [`addAccountMembership`](https://api-reference.swan.io/mutations/add-account-membership/) mutation invites one person to an account and sets what they can see and do there.
-
-Called with a [user access token](https://docs.swan.io/developers/using-api/authentication/#tokens-user) that belongs to a member of that account with the `canManageAccountMembership` permission. That member can only grant permissions they already have.
+The [`addAccountMembership`](https://api-reference.swan.io/mutations/add-account-membership/) mutation invites one person to an account and sets what they can see and do there. Call with a [user access token](https://docs.swan.io/developers/using-api/authentication/#tokens-user) that belongs to a member of that account with the `canManageAccountMembership` permission. That member can only grant permissions they already have.
 
 A successful call doesn’t give the new member access yet. If you grant any permission, the membership starts at `ConsentPending` status, and you need to send the returned `consentUrl` to the account holder, the legal representative, or a member with `canManageAccountMembership`.
 
@@ -103,7 +101,7 @@ A rejection comes back instead of a new membership. The person inviting can corr
 
 **What it means for the user:** members can only pass on permissions they hold themselves. For example, a team lead who can’t manage cards can’t invite a colleague who can.
 
-**Next step:** the inviter removes that permission and sends the request again. If the colleague does need it, someone who has both that permission and the right to manage members can [invite them](https://docs.swan.io/topics/accounts/memberships#permissions) or [add the permission later](https://docs.swan.io/topics/accounts/memberships/guide-update).
+**Next step:** The inviter removes that permission and sends the request again. If the colleague does need it, a member who holds that permission and can manage memberships can invite them instead. See [Add a member to your account](https://support.swan.io/hc/en-150/articles/17648698750877-Add-a-member-to-your-account). If that member can't add them either, contact Swan Support.
 
 ### The phone number is missing
 
@@ -111,7 +109,7 @@ A rejection comes back instead of a new membership. The person inviting can corr
 
 **What it means for the user:** the inviter left out the phone number but chose permissions that require one: managing beneficiaries, sending payments, or managing members.
 
-**Next step:** the inviter adds the colleague’s mobile number, with `+` and the country code. If they don’t have the number, the docs describe [email-only invitations](https://docs.swan.io/topics/accounts/memberships#invite), limited to viewing the account and managing cards. Check that this option is available to you first (see the question below).
+**Next step:** The inviter adds the colleague's own mobile number, with `+` and the country code. It must match the person who will use the account. See [Add a member to your account](https://support.swan.io/hc/en-150/articles/17648698750877-Add-a-member-to-your-account).
 
 ## Question for engineering before publishing
 
