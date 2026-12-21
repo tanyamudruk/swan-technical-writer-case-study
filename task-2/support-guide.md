@@ -9,13 +9,14 @@ It's written for your support team and doesn't require API knowledge.
 
 For technical details, see [Account memberships](https://docs.swan.io/topics/accounts/memberships).
 
-:::tip Start with the status
-Find the membership in your **Dashboard** > **Data** > **Account memberships**.
-Its status tells you what to do next.
-You can view memberships in the Dashboard, but you can't edit them.
-:::
+> [!TIP]
+> **Start with the status**
+>
+> Find the membership in your **Dashboard** > **Data** > **Account memberships**.
+> Its status tells you what to do next.
+> You can view memberships in the Dashboard, but you can't edit them.
 
-## Permissions {#permissions}
+## Permissions
 
 Each account member has their own permissions.
 Swan doesn't use roles such as "admin" or "viewer".
@@ -33,7 +34,7 @@ Swan doesn't use roles such as "admin" or "viewer".
 - Account members can only grant permissions they already have.
 - Account members invited with an email address only can only have `canViewAccount` and `canManageCards`.
 
-## Invitation process {#invitation}
+## Invitation process
 
 1. An account member with `canManageAccountMembership` adds the person with their name, birth date, email address, and phone number, including the country code (for example, +33).
 1. That account member consents to the invitation on their phone.
@@ -41,25 +42,25 @@ Swan doesn't use roles such as "admin" or "viewer".
 1. They follow the link, log in to Swan or sign up, and create a passcode. They might also need to verify their identity.
 1. If their details match the invitation, the membership is enabled.
 
-## Troubleshoot a failed invitation {#troubleshoot}
+## Troubleshoot a failed invitation
 
-### Quick triage {#triage}
+### Quick triage
 
 | Status | Meaning | Next action |
 |---|---|---|
 | `ConsentPending` | The inviter hasn't consented yet. | Ask the inviter to consent on their phone. If the details are wrong, they cancel and invite again. |
-| `InvitationSent` | The person hasn't accepted yet. | Follow the steps in [Invitation email not received](#email). |
-| `BindingUserError` | The person's details don't match the invitation. | Follow the steps in [Details don't match](#binding-error). |
+| `InvitationSent` | The person hasn't accepted yet. | Follow the steps in [Invitation email not received](#invitation-email-not-received). |
+| `BindingUserError` | The person's details don't match the invitation. | Follow the steps in [Details don't match](#details-dont-match). |
 | `Suspended` | Access is paused. | Ask the legal representative to resume or remove the membership. |
 | `Disabled` | Access is permanently closed. | The membership can't be restored. The inviter sends a new invitation. |
 
-### Invitation email not received {#email}
+### Invitation email not received
 
 1. Ask the person to check their spam folder.
 1. Confirm the email address on the invitation is the one they use.
 1. Ask the inviter to resend the invitation. They can resend it up to **five times per day**.
 
-### Details don't match {#binding-error}
+### Details don't match
 
 The Dashboard shows which detail doesn't match.
 In Web Banking, this status appears as **Conflict**.
@@ -74,12 +75,13 @@ In Web Banking, this status appears as **Conflict**.
 
 If your product doesn't support correcting memberships, share [Resolve a user binding error](https://support.swan.io/hc/en-150/articles/20431032028829-Resolve-a-user-binding-error) with the legal representative.
 
-:::warning Phone numbers
-If either phone number belongs to someone else, don't ask the user to change it.
-Contact Swan Support.
-:::
+> [!WARNING]
+> **Phone numbers**
+>
+> If either phone number belongs to someone else, don't ask the user to change it.
+> Contact Swan Support.
 
-## Contact Swan Support {#support}
+## Contact Swan Support
 
 Raise a Swan Support request in your **Dashboard** when:
 
