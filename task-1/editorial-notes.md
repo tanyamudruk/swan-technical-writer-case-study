@@ -8,7 +8,7 @@ I used Claude to read the three pages and list possible problems (more than 5). 
 - **Product (memberships):** Can a member in `BindingUserError` still see account and card information, or does it depend on the partner’s interface? This decides item 4.
 - **Product (memberships):** Is “inviter” the right word for whoever gives consent? Step 2 of Add a membership also names the account holder and the legal representative. This affects the wording of item 2.
 
-Items 3 and 5 need no check, because the pages themselves show the right answer.
+Item 3 needs no check, because the pages themselves show the right answer.
 
 ## Time spent
 
