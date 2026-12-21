@@ -1,4 +1,4 @@
-# Task 2: Editorial note
+# Task 2: Editorial notes
 
 ## How I wrote and checked the guide
 
