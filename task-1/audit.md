@@ -75,25 +75,7 @@ and from [Understand binding errors](https://docs.swan.io/topics/operations/guid
 
 Both pages agree that sensitive operations are blocked. They disagree on what the member can still see: the overview says basic account and card information is always available, and the troubleshooting guide says the member may see nothing.
 
-This is one of the first questions a blocked user asks support. An agent reading the overview could promise a user access they don’t have. A partner could also build their interface around information that isn’t there. I put it below items 2 and 3, which can make an invitation fail, because both pages agree on what matters most: the member can’t move money.
-
 I would check with the product manager for memberships. Does the API itself let a `BindingUserError` member read account and card information, with only the partner’s interface deciding what to show? Or does Swan restrict it in some cases?
-
-**Exact change (if the product confirms the troubleshooting guide is right):** in the overview, replace the sentence with:
-
-> “Account members whose membership status is `BindingUserError` can’t perform any sensitive operations, such as making a transfer or viewing their card numbers. Whether they can still view account and card information depends on your integration.”
-
-## 5. A “sign up” link opens the identification page
-
-Sentence pulled from [Binding user errors](https://docs.swan.io/topics/accounts/memberships#binding-errors):
-
-> “If you [invited the account member](https://docs.swan.io/topics/accounts/memberships/#invite) by verified email, the email you provided might not match the email they used to [sign up](https://docs.swan.io/topics/users/identifications/), or they might not have verified their email yet.”
-
-The link on “sign up” goes to `/topics/users/identifications/`, the user identification page. Two bullets above, in the same list, “signing up for an account” links to `/topics/users/#signup`, the sign-up section.
-
-Sign-up and identification are two different steps, and the same list gives them as two separate causes of a binding error. A reader who clicks to see where the sign-up email comes from instead lands on identification.
-
-**Exact change:** point the “sign up” link to `/topics/users/#signup`.
 
 # One thing to leave alone
 
