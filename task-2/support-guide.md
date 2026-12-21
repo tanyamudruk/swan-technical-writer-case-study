@@ -46,11 +46,10 @@ Swan doesn't use roles such as "admin" or "viewer".
 
 ### Quick triage
 
-To see an account membership's status, go to **Dashboard** > **Data** > **Account memberships**.
-You can filter the list by status, for example `BindingUserError`.
+Find the status in **Dashboard** > **Data** > **Account memberships**.
+You can filter the list by status.
 
-If the user is looking in Web Banking, account members with `canManageAccountMembership` see the list in **Web Banking** > **Members**.
-Some statuses have different names there: `BindingUserError` appears as **Conflict**, and `Enabled` appears as **Active**.
+In **Web Banking** > **Members**, two statuses have different names: **Conflict** means `BindingUserError`, and **Active** means `Enabled`.
 
 | Status | Meaning | Next action |
 |---|---|---|
