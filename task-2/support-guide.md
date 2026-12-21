@@ -10,8 +10,7 @@ It's written for your support team and doesn't require API knowledge.
 For technical details, see [Account memberships](https://docs.swan.io/topics/accounts/memberships).
 
 > [!TIP]
-> **Before you start**
-> 
+> **Before you start**. 
 > Find the membership in your **Dashboard** > **Data** > **Account memberships**. <!-- verified in https://docs.swan.io/topics/accounts/memberships/#permissions -->
 > Check the account membership status to find out where the invitation is in the process. <!-- based on invitation flow https://docs.swan.io/topics/accounts/memberships/#invite -->
 > You can view memberships in the Dashboard, but you can't edit them. <!-- this is an informed assumption based on the paragraph here https://docs.swan.io/topics/operations/guide-troubleshoot-binding-errors/#spot-a-binding-error -->
