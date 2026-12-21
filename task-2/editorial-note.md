@@ -28,3 +28,8 @@ After each point, I left an HTML comment in the guide's source saying how I veri
 
 - **More failure cases.** Cover other mistakes and how to fix them, such as an invitation that expires before consent, an invitee who declines, or a user who already belongs to another account.
 - **A test with real tickets.** Ask Support for the most common membership tickets, check the guide answers them, and have an agent try it on a live case.
+
+## Time spent
+
+About 2 hours.
+
