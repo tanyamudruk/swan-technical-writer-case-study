@@ -23,6 +23,7 @@ After each point, I left an HTML comment in the guide's source saying how I veri
 ## Extras
 
 - [Status diagram](invitation-flowchart.md): how a membership moves between statuses, so agents can see where a user is stuck.
+- [Support message suggestions](reply-templates.md): messages agents can adapt and send to users for each case in the guide.
 
 ## If I had more time
 
