@@ -46,6 +46,12 @@ Swan doesn't use roles such as "admin" or "viewer".
 
 ### Quick triage
 
+To see an account membership's status, go to **Dashboard** > **Data** > **Account memberships**.
+You can filter the list by status, for example `BindingUserError`.
+
+If the user is looking in Web Banking, account members with `canManageAccountMembership` see the list in **Web Banking** > **Members**.
+Some statuses have different names there: `BindingUserError` appears as **Conflict**, and `Enabled` appears as **Active**.
+
 | Status | Meaning | Next action |
 |---|---|---|
 | `ConsentPending` | The inviter hasn't consented yet. | Ask the inviter to consent on their phone. If the details are wrong, they cancel and invite again. |
@@ -63,7 +69,6 @@ Swan doesn't use roles such as "admin" or "viewer".
 ### Details don't match
 
 The Dashboard shows which detail doesn't match.
-In Web Banking, this status appears as **Conflict**.
 
 | Mismatch | Next action |
 |---|---|
