@@ -94,3 +94,22 @@ The link on “sign up” goes to `/topics/users/identifications/`, the user ide
 Sign-up and identification are two different steps, and the same list gives them as two separate causes of a binding error. A reader who clicks to see where the sign-up email comes from instead lands on identification.
 
 **Exact change:** point the “sign up” link to `/topics/users/#signup`.
+
+# One thing to leave alone
+
+I’d leave alone short facts that repeat across pages, when they’re one or two sentences and mean the same thing everywhere.
+
+For example, the same fact appears on two pages.
+
+[Binding user errors](https://docs.swan.io/topics/accounts/memberships#binding-errors):
+
+> “After an account member’s status is `Enabled`, updating their personal details doesn’t cause a user binding error.”
+
+[Understand binding errors](https://docs.swan.io/topics/operations/guide-troubleshoot-binding-errors#understand-binding-errors):
+
+> “Binding errors only occur during initial binding. Updating personal details on an `Enabled` membership doesn’t cause a binding error.”
+
+Readers usually land on one page, not the whole docs set. A developer reads the overview, and a support agent reads the troubleshooting guide. The repeat gives each of them the fact where they need it, without a link to follow. It’s only one sentence, so neither page gets harder to scan. Both versions also say the same thing, unlike items 1 and 4 in my list, where repeated information contradicts itself.
+
+The risk is that one copy gets updated and the other doesn’t. Before publishing a rule change, I’d search the docs for its key terms, such as “personal details” and “Enabled”, and update every copy.
+
