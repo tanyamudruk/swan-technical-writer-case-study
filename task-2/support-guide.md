@@ -61,9 +61,22 @@ In **Web Banking** > **Members**, two statuses have different names: **Conflict*
 
 ### Invitation email not received
 
-1. Ask the person to check their spam folder.
-1. Confirm the email address on the invitation is the one they use.
-1. Ask the inviter to resend the invitation. They can resend it up to **five times per day**.
+Swan sends the invitation from do-not-reply@swan.io to the email address entered when the membership was created.
+
+1. Check that the status is `InvitationSent`. An invitation can only be resent with this status.
+1. Ask the inviter to resend the invitation. It can be resent up to **five times per day** per membership.
+1. If the email still doesn't arrive, contact Swan Support.
+
+> [!IMPORTANT]
+> Web Banking sends invitations automatically.
+> If your product uses the Swan API, your product must send them instead.
+
+> [!NOTE]
+> **To check before publishing**
+>
+> - Can inviters resend an invitation in Web Banking, or only through the API? *Product*
+> - Can agents see the invited person's email address in the Dashboard, to confirm it's correct? *Product*
+> - Should agents suggest checking the spam folder? Is this a common cause? *Support*
 
 ### Details don't match
 
