@@ -1,8 +1,6 @@
 # Reply templates
 
-Short messages agents can send to users, one for each case in the [support guide](support-guide.md). They only repeat what the guide says. Replace the text in [brackets] before sending.
-
-The templates don't say which detail didn't match. It isn't confirmed yet what an agent can share, for example a birth date the inviter entered (see the open question for Legal in the [editorial note](editorial-note.md)).
+Short messages agents can send to users, one for each case in the [support guide](support-guide.md). Solely relying on what the guide says. Text in [brackets] should be replaced with relevant information before sending.
 
 ## Waiting for consent (`ConsentPending`)
 
@@ -14,11 +12,11 @@ The templates don't say which detail didn't match. It isn't confirmed yet what a
 
 ## Email not verified
 
-> Please verify your email address using the link in Swan's verification email. Make sure it's the email address you signed up with.
+> Please verify your email address using the link in Swan's verification email. Make sure to use the email address you signed up with.
 
 ## Identity not verified
 
-> Please complete your identity verification using the link you received by email or SMS. If the link has expired, let us know and we'll send you a new one.
+> Please complete your identity verification using the link you received by email or SMS. If the link has expired, let us know, and we'll send you a new one.
 
 ## Name or birth date doesn't match
 
@@ -26,11 +24,11 @@ The templates don't say which detail didn't match. It isn't confirmed yet what a
 
 ## Phone number doesn't match (the number on the invitation is correct)
 
-> The phone number you signed up with is different from the one on your invitation. Please update your sign-in number in Swan to [the number on the invitation]. The mismatch clears on its own once the number is updated.
+> The phone number you signed up with is different from the one on your invitation. Please update your sign-in number in Swan. The mismatch clears on its own once the number is updated.
 
 ## Access paused (`Suspended`)
 
-> Your access to this account is paused. Please contact [the legal representative], who can resume it.
+> Your access to this account is paused. Please contact [the legal representative] to resume it.
 
 ## Access closed (`Disabled`)
 
